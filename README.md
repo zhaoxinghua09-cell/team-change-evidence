@@ -55,6 +55,8 @@ python tools/tcep.py evaluate cases/invalid/01-meeting-record-alone.json
 python tools/tcep.py reassess cases/valid/01-one-human-review.json cases/rosters/roster-v2.json
 python tools/tcep.py diff cases/rosters/roster-v1.json cases/rosters/roster-v2.json
 python tools/tcep.py digest-text samples/draft-text.txt
+python -B independent/selftest_tcep_alt.py         # 49 selftests
+python tools/cross_implementation_check.py         # ref vs clean-room: 35+7, 0 mismatch
 ```
 
 Expected results (actual captured output is in `RUNS.md`):
@@ -69,6 +71,10 @@ Expected results (actual captured output is in `RUNS.md`):
   but alice still qualifies)
 - `reassess valid/01 ... roster-v1-role-lost.json` → `REVIEW_REQUIRED`,
   lost alice: `REVIEWER_LACKS_ROLE`
+- clean-room second implementation (same model, fresh context, spec-only) agrees
+  with the reference on all 35 verdicts + 7 change statuses and their reasons;
+  its own selftest is 49/49. This is a spec-clarity check, not an external
+  independent implementer.
 
 ## What is here
 
@@ -82,6 +88,8 @@ Expected results (actual captured output is in `RUNS.md`):
 | [`schema/tcep-case-0.1.schema.json`](schema/tcep-case-0.1.schema.json) | JSON Schema companion (structure only; the evaluator is the contract) |
 | [`tools/tcep.py`](tools/tcep.py) | Reference evaluator: evaluate, reassess, roster diff, text digest |
 | [`tools/run_conformance.py`](tools/run_conformance.py) | 35 claim + 7 change cases + negative control on the harness |
+| [`independent/`](independent/) | Clean-room second implementation (`tcep_alt.py`), 49 selftests; asserts independence limits and lists ambiguities found |
+| [`tools/cross_implementation_check.py`](tools/cross_implementation_check.py) | Cross-checks reference vs clean-room on all 35+7 cases (verdict, reviewers, status, reasons) |
 | [`cases/valid/`](cases/valid/) · [`cases/invalid/`](cases/invalid/) | Signed test vectors, including the team-change pair |
 | [`cases/rosters/`](cases/rosters/) | Participant-set snapshots (v1/v2 + role-loss, key-rotation, bob-removed variants) |
 | [`cases/expected.json`](cases/expected.json) | Expected verdicts, included reasons and qualifying reviewers |
@@ -136,13 +144,14 @@ See [`docs/THREAT-MODEL.md`](docs/THREAT-MODEL.md) for the full list.
 ## Verification and provenance
 
 - `MANIFEST.sha256` lists sha256 of every shipped file except itself;
-  `MANIFEST.json` holds per-file sha256/size plus the commit/run metadata at
-  release time. `python tools/verify_manifest.py` checks the tree.
+  `MANIFEST.json` holds per-file sha256/size and the generated date.
+  `python tools/verify_manifest.py` checks the tree.
 - `tools/build_cases.py` is the deterministic generator for the signed test
   vectors: test keys are derived from public fixed strings and are **test
   only**. Regenerating should reproduce the fixtures byte-for-byte.
-- CI: `.github/workflows/verify.yml` runs the same conformance suite and
-  manifest check on a clean checkout.
+- CI: `.github/workflows/verify.yml` runs the conformance suite, the
+  clean-room selftests and cross-check, the deterministic fixture regeneration
+  check, and the manifest check on a clean checkout.
 
 ## License
 

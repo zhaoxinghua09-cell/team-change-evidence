@@ -7,8 +7,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "sha256": "f0fe70fa02c44a37baee23e258b7622992c395d2ca4cb92de03f50a8962ff729",
-      "size": 756
+      "sha256": "db449278bdcf35c428e2bb617eb27115521245aaa6564beab8784235244a3024",
+      "size": 1001
     },
     {
       "path": ".gitignore",
@@ -242,8 +242,8 @@
     },
     {
       "path": "docs/REVIEW-20261214.md",
-      "sha256": "b26a1ee3728d4345b8503664957262485baf020dc2970bae9c3d18d54c74d907",
-      "size": 4883
+      "sha256": "8ee583945a2064732e448a0fb84dbd1512dac5600af3b78d49797d8c645aea57",
+      "size": 5876
     },
     {
       "path": "docs/THREAT-MODEL.md",
@@ -256,14 +256,29 @@
       "size": 4356
     },
     {
+      "path": "independent/README.md",
+      "sha256": "931f7a35ceaf93ab974b7d730bc9b09aab7bb373bd06147a3d83eead5eff0fcf",
+      "size": 19843
+    },
+    {
+      "path": "independent/selftest_tcep_alt.py",
+      "sha256": "2ca863e5dfcfb4bbe28c953c68176ad702133e735931f03e8086e11fce309000",
+      "size": 36190
+    },
+    {
+      "path": "independent/tcep_alt.py",
+      "sha256": "0fb3f3c67c8605c5cd2a7b75f786f371a4a4c09c6333b464c59f03b37244e6f8",
+      "size": 30717
+    },
+    {
       "path": "LICENSE",
       "sha256": "a977369859af891f1701bf179482728e8130cab170df32f313e91224119bb8b0",
       "size": 1517
     },
     {
       "path": "README.md",
-      "sha256": "35ddb9bfc7f998252cd4dfb7796abea11f2285e4b3a1f6140b15d6611709fdf5",
-      "size": 8780
+      "sha256": "7befd4db15f3eff9180bd19286f9e57a9dd266bf8a2dae0eec51f0120b6f1a56",
+      "size": 9598
     },
     {
       "path": "requirements.txt",
@@ -272,8 +287,8 @@
     },
     {
       "path": "RUNS.md",
-      "sha256": "03ad76d434f8e06edd5efea7c584cd96d253678bcd79dc7c58ce363d62685053",
-      "size": 6319
+      "sha256": "5e94d655cad3b3aa1a1ac6d718abce2196efbef62c647ac1204aa690f8c57468",
+      "size": 7032
     },
     {
       "path": "samples/draft-text.txt",
@@ -292,13 +307,18 @@
     },
     {
       "path": "STATUS.md",
-      "sha256": "f5a0cc6bcd48c31a9dce35fe828b41991ca8f95435689c9d3c149d3652443811",
-      "size": 2604
+      "sha256": "8e39eff7289883c63e587c6cf28cf057b614d863deb41df2ec7608318dfaf7b9",
+      "size": 2983
     },
     {
       "path": "tools/build_cases.py",
       "sha256": "1db1cff973e50566e237a71d136508c8fff7a061e3781ffae9bfd5f3d2d7b7f1",
       "size": 24592
+    },
+    {
+      "path": "tools/cross_implementation_check.py",
+      "sha256": "5954a77653832ab84d40fe2c82af731528cebd1df466cb24a4d99ac4366e20ae",
+      "size": 3608
     },
     {
       "path": "tools/make_manifest.py",

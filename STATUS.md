@@ -38,6 +38,11 @@
   `invalid/23`). Full suite: **35 claim + 7 change cases, 0 failures**.
 - Manifest: `MANIFEST.sha256` covers every shipped file except itself (so it
   includes `MANIFEST.json`). `python tools/verify_manifest.py` checks the tree.
+- **Clean-room cross-check:** a fresh-context implementation written from
+  `spec/tcep-0.1.md` + schema only (`independent/tcep_alt.py`) passes its own
+  49 selftests and matches the reference on all **35 claim + 7 change cases**
+  (verdict/status, qualifying reviewers, reasons): 0 mismatches. This is the
+  same model in a new context, not an external third-party implementer.
 
 ## Publication
 

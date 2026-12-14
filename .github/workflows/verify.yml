@@ -14,13 +14,17 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.13"
       - name: Install
         run: python -m pip install -r requirements.txt
       - name: Conformance suite (35 claim + 7 change cases)
         run: python tools/run_conformance.py
       - name: Sample evaluation
         run: python tools/tcep.py evaluate cases/valid/01-one-human-review.json
+      - name: Clean-room implementation selftest (spec-only second implementation)
+        run: python -B independent/selftest_tcep_alt.py
+      - name: Reference vs clean-room cross-check
+        run: python tools/cross_implementation_check.py
       - name: Fixture generator is deterministic
         run: |
           python tools/build_cases.py

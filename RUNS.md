@@ -99,3 +99,23 @@ The negative control in `tools/run_conformance.py` flips a valid case's expected
 verdict and requires the harness to reject that expectation. It does.
 
 These outputs are from the local checkout; `MANIFEST.sha256` pins the bytes.
+
+## 3. Clean-room second implementation (same model, fresh context)
+
+The second implementation was written from `spec/tcep-0.1.md` and the schema
+only; it did not read the reference evaluator or expected results. It is not an
+external independent implementer.
+
+```text
+$ python -B independent/selftest_tcep_alt.py
+...
+tcep_alt selftest: 49 passed, 0 failed, 49 total
+
+$ python tools/cross_implementation_check.py
+-- 35 claim + 7 change cases; load-bearing mismatches=0, reason-only notes=0
+RESULT: PASS
+```
+
+`independent/README.md` lists 19 points where the spec leaves auxiliary result
+shape or error-accumulation order unspecified; the load-bearing outcomes and
+reason sets still match exactly on all 42 cases.
