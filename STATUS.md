@@ -12,6 +12,12 @@
 - **Status:** draft for public comment. **Not** a W3C Community Group Report,
   **not** a W3C Standard, **not** endorsed by W3C or any organisation.
 
+Post-release strengthening (2026-12-14): added `docs/MAPPING.md` (reuse
+VC/Data Integrity/PROV-O/C2PA/SCITT building blocks), a worked
+`examples/publishing-service.md` scenario, and `docs/CLARIFICATIONS-0.2-DRAFT.md`
+recording the 19 clean-room ambiguities. These are documentation additions;
+the normative profile and all 35+7 fixtures are unchanged.
+
 ## W3C group state
 
 - The group was still listed as a **Proposed Group** on 2026-12-14 with

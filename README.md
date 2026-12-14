@@ -82,9 +82,12 @@ Expected results (actual captured output is in `RUNS.md`):
 |---|---|
 | [`spec/tcep-0.1.md`](spec/tcep-0.1.md) | The profile: terms, data model, evaluation algorithm, team-change rule, limits |
 | [`docs/LANDSCAPE.md`](docs/LANDSCAPE.md) | Related standards, deployed practice and the specific gap this strawman targets (with primary URLs) |
+| [`docs/MAPPING.md`](docs/MAPPING.md) | How the TCEP fields map to/reuse VC, Data Integrity, PROV-O, C2PA, SCITT and in-toto instead of replacing them |
+| [`docs/CLARIFICATIONS-0.2-DRAFT.md`](docs/CLARIFICATIONS-0.2-DRAFT.md) | The 19 ambiguities exposed by the clean-room implementation, proposed 0.2 decisions (not yet normative) |
 | [`docs/THREAT-MODEL.md`](docs/THREAT-MODEL.md) | Attacks the evaluator catches, and the limits it honestly does not cover |
 | [`docs/REVIEW-20261214.md`](docs/REVIEW-20261214.md) | Fresh-context adversarial review and citation spot-check; findings, fixes and residual limits |
 | [`docs/W3C-INPUT.md`](docs/W3C-INPUT.md) | One-page contribution note prepared for the group's public list after launch |
+| [`examples/publishing-service.md`](examples/publishing-service.md) | Worked publishing-service story: meeting record alone → signed review receipt → team change → carry-forward/review-required |
 | [`schema/tcep-case-0.1.schema.json`](schema/tcep-case-0.1.schema.json) | JSON Schema companion (structure only; the evaluator is the contract) |
 | [`tools/tcep.py`](tools/tcep.py) | Reference evaluator: evaluate, reassess, roster diff, text digest |
 | [`tools/run_conformance.py`](tools/run_conformance.py) | 35 claim + 7 change cases + negative control on the harness |
