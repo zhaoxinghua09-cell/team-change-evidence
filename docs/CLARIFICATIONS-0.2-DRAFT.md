@@ -26,6 +26,8 @@ load-bearing outcomes and reasons.
 | 16 | Multiple receipts per reviewer (§5.2) | which “the signing key” counts | Reviewer remains qualified if at least one of the original qualifying receipts' keys is still bound (with same principal/kind/role). |
 | 17 | rosterDiff (§5.2) | exact JSON shape | Choose one: `addedMembers`, `removedMembers`, `changedMembers` plus team/version/validity from-to; null when incomparable. |
 | 18 | Reassess I/O failure (§5.2) | unreadable/malformed original case vs new roster | New roster unreadable → INVALID_NEW_PARTICIPANT_SET; valid new roster + bad original → BASIS_NOT_ESTABLISHED. |
+| 19 | Subject digest scope (§3.2) | `subjectDigest` does not say whether it is the reviewed source bytes or the served/rendered form. LPA v0.1 separates the two and warns that rendered HTML changes per request. | Keep `subjectDigest` as the exact bytes to which the review claim applies; if delivered-form integrity is needed, add a separate `renderedDigest` (a delivery-integrity field, `attested:false`, never a review claim). Do not silently accept one digest for both. |
+| 20 | Exclusion semantics (§4.4) | chant's review/quorum work excludes the decider and an agent role and tracks open dissents, while TCEP only has `kind:human` and `action:reviewed`. | For v0.2, define explicitly whether any self-review or objection semantics are in scope. TCEP 0.1 has no decider field and treats `decision` as descriptive; adding `decider` exclusion or "met with objections" requires a new claim, fixtures and reason codes, not a wording change. |
 
 **Why this matters:** the clean-room check showed the load-bearing outcomes
 agree; these 19 areas are where a second independent implementation could

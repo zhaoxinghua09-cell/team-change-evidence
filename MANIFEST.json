@@ -237,13 +237,18 @@
     },
     {
       "path": "docs/CLARIFICATIONS-0.2-DRAFT.md",
-      "sha256": "48b52b45495c3a4dde07da03146c939713d13a3bc6ae600dc9397ba46f729775",
-      "size": 5219
+      "sha256": "f842d4eb8ce10b7bcf66700523e7859ec9a4c3efe8697c768627df9e803ea3ec",
+      "size": 6165
+    },
+    {
+      "path": "docs/COMPETITIVE-ASSESSMENT.md",
+      "sha256": "ff838ae84b0d4ff442e2b2a0191b67a7c1640c2646eff0a8ab7a8c0eb4c21315",
+      "size": 9514
     },
     {
       "path": "docs/LANDSCAPE.md",
-      "sha256": "30383ecfd34f9241afd7cdf8cb9b6d2720d8875b6508504e41ae4c149d91d9ad",
-      "size": 32716
+      "sha256": "6acac7631c0b3b6b154c1ef0fcbc6052e4b1e7a252dde32fd1c16be799430eac",
+      "size": 32813
     },
     {
       "path": "docs/MAPPING.md",
@@ -292,8 +297,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "bbf8eb42356eabee378216be5a472f63e8a4ae1eca475d3a419baade0b0f1903",
-      "size": 10136
+      "sha256": "f0300ae454a5030fe790bdce5f4c4cfdad43cc9afb2669abdaaa7ec7cb6896b9",
+      "size": 10308
     },
     {
       "path": "requirements.txt",

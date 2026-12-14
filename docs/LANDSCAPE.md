@@ -1,7 +1,8 @@
 # What already exists — and the narrow gap TCEP 0.1 targets
 
-**Primary-source scan, status as of 2026-12-14.** This is a contribution note,
-not a survey paper. It reads official specifications, working-group pages and
+**Primary-source scan, status as of 2026-12-14; addendum 2026-12-15**
+(LPA v0.1 and chant review/quorum — see `docs/COMPETITIVE-ASSESSMENT.md`).
+This is a contribution note, not a survey paper. It reads official specifications, working-group pages and
 product documentation; it does not rely on blog summaries for technical
 claims. Where a point could not be verified from a public source it is marked
 **UNVERIFIED** instead of guessed.

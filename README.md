@@ -82,6 +82,7 @@ Expected results (actual captured output is in `RUNS.md`):
 |---|---|
 | [`spec/tcep-0.1.md`](spec/tcep-0.1.md) | The profile: terms, data model, evaluation algorithm, team-change rule, limits |
 | [`docs/LANDSCAPE.md`](docs/LANDSCAPE.md) | Related standards, deployed practice and the specific gap this strawman targets (with primary URLs) |
+| [`docs/COMPETITIVE-ASSESSMENT.md`](docs/COMPETITIVE-ASSESSMENT.md) | 2026-12-15 competitor scan: LPA, chant review/quorum, what is best, where TCEP is ahead and behind |
 | [`docs/MAPPING.md`](docs/MAPPING.md) | How the TCEP fields map to/reuse VC, Data Integrity, PROV-O, C2PA, SCITT and in-toto instead of replacing them |
 | [`docs/CLARIFICATIONS-0.2-DRAFT.md`](docs/CLARIFICATIONS-0.2-DRAFT.md) | The 19 ambiguities exposed by the clean-room implementation, proposed 0.2 decisions (not yet normative) |
 | [`docs/THREAT-MODEL.md`](docs/THREAT-MODEL.md) | Attacks the evaluator catches, and the limits it honestly does not cover |
