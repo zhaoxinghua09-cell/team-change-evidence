@@ -1,0 +1,24 @@
+{
+  "added": [
+    "clerk-agent"
+  ],
+  "changed": [
+    {
+      "fields": {
+        "roles": {
+          "from": [
+            "observer"
+          ],
+          "to": [
+            "reviewer"
+          ]
+        }
+      },
+      "principal": "carol"
+    }
+  ],
+  "newDigest": "sha256:539eb6651af128e435cc2b2a677bee5b9893b8e5ae5275e8e2d51e577fb4ad10",
+  "oldDigest": "sha256:b42bfdbd420f3bad6e1c364456588ab436466962ec7f008d2717638ef47b0a86",
+  "removed": [],
+  "same": false
+}

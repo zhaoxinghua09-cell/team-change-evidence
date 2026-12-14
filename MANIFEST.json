@@ -1,0 +1,328 @@
+{
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "16464168f06b938ff5ffd51463a4ccb3d5bc9ae699e34507df45bdfae3868632",
+      "size": 108
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "f0fe70fa02c44a37baee23e258b7622992c395d2ca4cb92de03f50a8962ff729",
+      "size": 756
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "6e8dd6781ae31255ada2f1505a8afc4d23cdf1dd98039f2ec6388c6218539177",
+      "size": 42
+    },
+    {
+      "path": "cases/change.json",
+      "sha256": "dc82646b7c59e5e77cbe219617ba2b88faa1be96200512b72df30b64c15be818",
+      "size": 1891
+    },
+    {
+      "path": "cases/expected.json",
+      "sha256": "cd0a3536d00df5e2d2e1f6bd154725b2815d6124e5a710bbcde2298250a86278",
+      "size": 4819
+    },
+    {
+      "path": "cases/invalid/01-meeting-record-alone.json",
+      "sha256": "b7f9a3966a5ee39b44e38d662adf5b22fe65330e1a6435286325e8bd0a6e7c2b",
+      "size": 3168
+    },
+    {
+      "path": "cases/invalid/02-meeting-record-with-digest-no-receipt.json",
+      "sha256": "5ad9ff083ed5cc7c4f85ec1482b21710f756489c27ac33729195f5f31956ca8c",
+      "size": 3327
+    },
+    {
+      "path": "cases/invalid/03-subject-digest-mismatch.json",
+      "sha256": "057ed9695f37dad24ceecb77d535b7a0c52c5eab3f4182212ddc75de6178ce3e",
+      "size": 3752
+    },
+    {
+      "path": "cases/invalid/04-agent-reviewer.json",
+      "sha256": "fcd4f4ea46817a7e4e2ff85ee1c2ef589a1847188d7c14b1b1a6708f7e46f1ac",
+      "size": 3765
+    },
+    {
+      "path": "cases/invalid/05-reviewer-lacks-role.json",
+      "sha256": "78d6305010d8d33fd4a6b53b095e93f2a81737e21b80512856fa97f5a331a613",
+      "size": 3747
+    },
+    {
+      "path": "cases/invalid/06-reviewer-not-in-participant-set.json",
+      "sha256": "8e65579e1cc2f63acdc2a2e56ff289ed92606d9c98753b212ea77dbfdec5ff88",
+      "size": 3759
+    },
+    {
+      "path": "cases/invalid/07-participant-set-digest-mismatch.json",
+      "sha256": "741cc95f8d697a0acb0f33ed8327a157ca919d8349abcd652a6d74419203e64d",
+      "size": 3747
+    },
+    {
+      "path": "cases/invalid/08-tampered-signature.json",
+      "sha256": "3a28fe533e6b48d312e2c9fa24654086bab1cd59bf444439596ce88fd2ba1aee",
+      "size": 3745
+    },
+    {
+      "path": "cases/invalid/09-untrusted-key.json",
+      "sha256": "3fc6aba20f8daeee6884397c93ae0a197744830a5e18e28284e63aa42c1e97b4",
+      "size": 3751
+    },
+    {
+      "path": "cases/invalid/10-review-outside-roster-validity.json",
+      "sha256": "f65bcb43d8756222a201e32a03770e0821798cf696625f2422d0bf5e60ce75a7",
+      "size": 3747
+    },
+    {
+      "path": "cases/invalid/11-approval-is-not-review.json",
+      "sha256": "1a02cc12c32137f09c0ee4e2ec56d61c3edc17153b34e2f994427ab72f7a45b4",
+      "size": 3755
+    },
+    {
+      "path": "cases/invalid/12-quorum-not-met.json",
+      "sha256": "56c0c85c1322fbc02f35d9de8d5d0df29e888f06094af1c67cfb560d10c5bd95",
+      "size": 3748
+    },
+    {
+      "path": "cases/invalid/13-old-receipt-for-current-team.json",
+      "sha256": "75fa9d710c3089f668612275bf9cc596588c14de1bb787536f6e57c1aed14681",
+      "size": 5299
+    },
+    {
+      "path": "cases/invalid/14-unknown-configuration.json",
+      "sha256": "15d926b414ab889230b5fad25974fd8b078f13a5e4134485b6769c9c872d22e8",
+      "size": 3747
+    },
+    {
+      "path": "cases/invalid/15-reviewer-key-not-bound.json",
+      "sha256": "a25fd26070e04b2282b4cd1f8bd84122ec213372c32ec7eb77f0918389aba87c",
+      "size": 3749
+    },
+    {
+      "path": "cases/invalid/16-no-evidence.json",
+      "sha256": "2564254f6d58cf1847569674fde94f44d74d91e48748382b1a857109a0d15cfd",
+      "size": 2934
+    },
+    {
+      "path": "cases/invalid/17-missing-subject-digest.json",
+      "sha256": "be1d3251f141384f5fdde6cf093ee4329b21f70ec24c4fb100375a9c68d9210e",
+      "size": 2838
+    },
+    {
+      "path": "cases/invalid/18-unsupported-claim-kind.json",
+      "sha256": "2f7e0a4ef51f6461e2c677d6c57bb2fa65230ee61693f7381fbe097cc48fccb8",
+      "size": 2930
+    },
+    {
+      "path": "cases/invalid/19-quorum-needs-distinct-reviewers.json",
+      "sha256": "1f81bf32e6e61dde108241ea9057418bd8c1385a4a1978ce15392fb261a0af8f",
+      "size": 4560
+    },
+    {
+      "path": "cases/invalid/20-invalid-configuration.json",
+      "sha256": "9bf3f091ad59966f188f75ff6a0d2ad11655d7f6eb093410e4ef5f84986ede00",
+      "size": 2930
+    },
+    {
+      "path": "cases/invalid/21-configuration-digest-mismatch.json",
+      "sha256": "20e35f99418faf2bd90bd8c9db4823b50fbab4974441f04448b302ec85873674",
+      "size": 3944
+    },
+    {
+      "path": "cases/invalid/22-duplicate-principal-in-roster.json",
+      "sha256": "0a60320b0bbf2868450d3fb6a6062206b8bb8d41f754965c827c600bac11ae2d",
+      "size": 3148
+    },
+    {
+      "path": "cases/invalid/23-one-key-bound-to-two-principals.json",
+      "sha256": "a52e8ae8035b8258d4c94476eb54cee9eb5ed5ce9d4ba2a88428201a432b6219",
+      "size": 2962
+    },
+    {
+      "path": "cases/invalid/24-not-a-digest-value.json",
+      "sha256": "2b8643894456f201d22bb8720f4b7c835e4f495f09b7c50031999d988a295aa7",
+      "size": 2882
+    },
+    {
+      "path": "cases/invalid/25-approved-cannot-be-review-action.json",
+      "sha256": "0f810b10054d8b96e1316cded668ce92b7537da323b6cc75f43bec31d14c38da",
+      "size": 3763
+    },
+    {
+      "path": "cases/invalid/26-public-key-alias-quorum.json",
+      "sha256": "f90f167758593836eac4e468d166b2affc2639aff8dc7cbac0598c577b689e39",
+      "size": 4720
+    },
+    {
+      "path": "cases/invalid/27-non-rfc3339-timestamp.json",
+      "sha256": "4425df96a2a6913a2e73069d3dff82eeb566a1f4d6edfe6b0d889b0348c71501",
+      "size": 3755
+    },
+    {
+      "path": "cases/rosters/diff-v1-v2.json",
+      "sha256": "a7cfdedf7848840673ddcc664fe7b4dd647827f8f5fd8fd77a0a642c867441ab",
+      "size": 477
+    },
+    {
+      "path": "cases/rosters/roster-v1-bob-removed.json",
+      "sha256": "d7851ffd7c622660abc2fead07c870efa9b5bcb085754a0adea5e2ab349abd44",
+      "size": 829
+    },
+    {
+      "path": "cases/rosters/roster-v1-key-rotated.json",
+      "sha256": "65d6f1e5da2a432e329c3cfe0901e39484dc314078816f7c4f496174ddb2d712",
+      "size": 979
+    },
+    {
+      "path": "cases/rosters/roster-v1-role-lost.json",
+      "sha256": "dec276d5dcc632b088d0d8e9d1952386fda90e2472521d8c918d05037b4dae92",
+      "size": 977
+    },
+    {
+      "path": "cases/rosters/roster-v1.json",
+      "sha256": "22df17c55a8274f133fbb3176f9d2d25522b9bab82012a3361c10db46454de43",
+      "size": 967
+    },
+    {
+      "path": "cases/rosters/roster-v2.json",
+      "sha256": "a5a529b1497814d43c61cfe43886bd52bf4bba760e39633069d085d3d9336ea6",
+      "size": 1133
+    },
+    {
+      "path": "cases/test-keys.json",
+      "sha256": "dfe6c26e493adccc66a835986d011439b00d78007f6014a688e33119bcf49785",
+      "size": 1040
+    },
+    {
+      "path": "cases/valid/01-one-human-review.json",
+      "sha256": "a566909990dac26ee210c9136f150cf16c539e8cf9a9546db85cf1eabda5eaeb",
+      "size": 3745
+    },
+    {
+      "path": "cases/valid/02-quorum-of-two.json",
+      "sha256": "63dba52058cdcf3f8a3e73f494cc58ae15559d124b2d64451dda0cb73aa73892",
+      "size": 4552
+    },
+    {
+      "path": "cases/valid/03-rejected-decision-still-review.json",
+      "sha256": "d99c67b91ab434d1f63a7b16417f399256df8907484ecdab8b708d83b83771ba",
+      "size": 3752
+    },
+    {
+      "path": "cases/valid/04-historical-claim-after-change.json",
+      "sha256": "14262d5a9567f8a47ebedcd54da4aad9a70381cab7cdf5f552f19f33bf42dd74",
+      "size": 5293
+    },
+    {
+      "path": "cases/valid/05-fresh-review-after-change.json",
+      "sha256": "422d710d0acd23886c6a1dcaceb186516df6032ca4372a034b99fe2dea14dcfd",
+      "size": 5296
+    },
+    {
+      "path": "cases/valid/06-meeting-record-plus-receipt.json",
+      "sha256": "8c4a0e5031c1d3f6b53dbbf3dfc83bcdea7e841860eac3cc349d29768070b889",
+      "size": 3979
+    },
+    {
+      "path": "cases/valid/07-validity-boundary-inclusive.json",
+      "sha256": "f9f81f0a444e253d2dd16f7f45578a7f3ac08167737ef31670fce5ab9b28ef68",
+      "size": 3748
+    },
+    {
+      "path": "cases/valid/08-alice-newer-snapshot-fresh.json",
+      "sha256": "e425ec154a7376c15341e06df1cf170c34d654b57741b5e9f4d58b4aa7908a87",
+      "size": 5296
+    },
+    {
+      "path": "docs/LANDSCAPE.md",
+      "sha256": "30383ecfd34f9241afd7cdf8cb9b6d2720d8875b6508504e41ae4c149d91d9ad",
+      "size": 32716
+    },
+    {
+      "path": "docs/REVIEW-20261214.md",
+      "sha256": "b26a1ee3728d4345b8503664957262485baf020dc2970bae9c3d18d54c74d907",
+      "size": 4883
+    },
+    {
+      "path": "docs/THREAT-MODEL.md",
+      "sha256": "6c41bdeeb7f145c9d9f60b4637e54f468d8d68d6d1569a0d847ab553711e4d56",
+      "size": 6768
+    },
+    {
+      "path": "docs/W3C-INPUT.md",
+      "sha256": "e5d468a1fc9a19df59bf32c93e5f2cb4398ccb64910c1d1b5e09886e73c51ddc",
+      "size": 4356
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "a977369859af891f1701bf179482728e8130cab170df32f313e91224119bb8b0",
+      "size": 1517
+    },
+    {
+      "path": "README.md",
+      "sha256": "35ddb9bfc7f998252cd4dfb7796abea11f2285e4b3a1f6140b15d6611709fdf5",
+      "size": 8780
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "37b484db902b66118ca669553d1438cdb5bc8814d0eec3304938b13d305f47cf",
+      "size": 17
+    },
+    {
+      "path": "RUNS.md",
+      "sha256": "03ad76d434f8e06edd5efea7c584cd96d253678bcd79dc7c58ce363d62685053",
+      "size": 6319
+    },
+    {
+      "path": "samples/draft-text.txt",
+      "sha256": "1061a756a85522a07902f2344749da619f22863b7e576c657523b8ec61da6f49",
+      "size": 163
+    },
+    {
+      "path": "schema/tcep-case-0.1.schema.json",
+      "sha256": "5ed971d05e34513b0ad78679e273bd9b244e2903030b69f42a518ee6646e32ab",
+      "size": 4151
+    },
+    {
+      "path": "spec/tcep-0.1.md",
+      "sha256": "18804eff02c31ce95ef34ec274f0377d5fdebebad871ae99f788cf63ba446f0a",
+      "size": 25327
+    },
+    {
+      "path": "STATUS.md",
+      "sha256": "f5a0cc6bcd48c31a9dce35fe828b41991ca8f95435689c9d3c149d3652443811",
+      "size": 2604
+    },
+    {
+      "path": "tools/build_cases.py",
+      "sha256": "1db1cff973e50566e237a71d136508c8fff7a061e3781ffae9bfd5f3d2d7b7f1",
+      "size": 24592
+    },
+    {
+      "path": "tools/make_manifest.py",
+      "sha256": "e06dad1051453f56b129be52cddd079a741738a774b321cd923afcf5c7b13dee",
+      "size": 1921
+    },
+    {
+      "path": "tools/run_conformance.py",
+      "sha256": "06c42930cc46eba7f40bb5a47cd0f7b39b7bdbf165b3bced919ffd5ff1cf6c27",
+      "size": 4420
+    },
+    {
+      "path": "tools/tcep.py",
+      "sha256": "53498942a06000d6b22e3f7930a4c257ff603931b622ec4071142319cbcc345a",
+      "size": 22801
+    },
+    {
+      "path": "tools/verify_manifest.py",
+      "sha256": "14973a44ab3fd449defa2498ef916e85001f0d575b0d563fab4ec4f3dd03982b",
+      "size": 1739
+    }
+  ],
+  "generatedOn": "2026-12-14",
+  "note": "sha256 covers the exact file bytes. MANIFEST.sha256 covers every file except itself (so it includes this MANIFEST.json).",
+  "profile": "tcep/0.1",
+  "title": "Team-Change Evidence Profile contribution kit"
+}

@@ -1,0 +1,1 @@
+The publishing service should state that a named human reviewed this exact text, and classify the claim as NOT EVALUABLE when the evidence does not bind the text.

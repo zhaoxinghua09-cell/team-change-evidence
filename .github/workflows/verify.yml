@@ -1,0 +1,29 @@
+name: verify
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  conformance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: python -m pip install -r requirements.txt
+      - name: Conformance suite (35 claim + 7 change cases)
+        run: python tools/run_conformance.py
+      - name: Sample evaluation
+        run: python tools/tcep.py evaluate cases/valid/01-one-human-review.json
+      - name: Fixture generator is deterministic
+        run: |
+          python tools/build_cases.py
+          git diff --exit-code -- cases
+      - name: Manifest
+        run: python tools/verify_manifest.py

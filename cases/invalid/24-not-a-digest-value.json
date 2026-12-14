@@ -1,0 +1,114 @@
+{
+  "claim": {
+    "configurationDigest": "sha256:99995ce49ef83be2c9efec9e7a8255c8f7b38cf994a0b10a7f2e0e4bd3fc509d",
+    "kind": "human_review",
+    "participantSetDigest": "sha256:b42bfdbd420f3bad6e1c364456588ab436466962ec7f008d2717638ef47b0a86",
+    "subjectDigest": "not-a-sha256-digest"
+  },
+  "evidence": {
+    "configurations": [
+      {
+        "id": "single-reviewer",
+        "profile": "tcep.review-configuration/0.1",
+        "quorum": 1,
+        "requiredAction": "reviewed",
+        "requiredRole": "reviewer"
+      }
+    ],
+    "meetingRecords": [],
+    "participantSets": [
+      {
+        "members": [
+          {
+            "keys": [
+              "alice-2026"
+            ],
+            "kind": "human",
+            "principal": "alice",
+            "roles": [
+              "reviewer"
+            ]
+          },
+          {
+            "keys": [
+              "bob-2026"
+            ],
+            "kind": "human",
+            "principal": "bob",
+            "roles": [
+              "reviewer"
+            ]
+          },
+          {
+            "keys": [
+              "carol-2026"
+            ],
+            "kind": "human",
+            "principal": "carol",
+            "roles": [
+              "observer"
+            ]
+          },
+          {
+            "keys": [
+              "dave-2026"
+            ],
+            "kind": "human",
+            "principal": "dave",
+            "roles": [
+              "reviewer"
+            ]
+          },
+          {
+            "keys": [
+              "reviewer-agent-2026"
+            ],
+            "kind": "agent",
+            "principal": "reviewer-agent",
+            "roles": [
+              "reviewer"
+            ]
+          }
+        ],
+        "profile": "tcep.participant-set/0.1",
+        "team": "team-alpha",
+        "validFrom": "2026-12-01T00:00:00Z",
+        "validUntil": "2026-12-10T23:59:59Z",
+        "version": "v1"
+      }
+    ],
+    "receipts": []
+  },
+  "id": "invalid-24",
+  "profile": "tcep/0.1",
+  "trustedKeys": {
+    "alice-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "1Iodt2vD0M20xwiedmiJp1D2VbyNqN75wYC4bO1HcN0"
+    },
+    "bob-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "JhwDTzHrTohO943DfFnycwe8DTG3M6bafbUP3Ns7-2g"
+    },
+    "carol-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "SOwr5VFNlI8s7WqB9jHabmYsD4wcJKsy9nHJqTD1LZo"
+    },
+    "clerk-agent-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "C2BdhT58GmX_QB159O_IHiSqDUrX4QflJZJqcth-ONU"
+    },
+    "dave-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "gAXevjzY75sLMHn_eBUhiXTSVZETCrQtZYuTlF5Bg-s"
+    },
+    "reviewer-agent-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "mzlxShZwgnQf7druLsh84Hvf-OcdXkDIKX6vsh3SeeM"
+    },
+    "stephanie-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "JEhiUslbKF2bvkaJThWDp1uPIzfzO4QlMrqVxdQ49j0"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "keys": {
+    "alice-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "1Iodt2vD0M20xwiedmiJp1D2VbyNqN75wYC4bO1HcN0"
+    },
+    "bob-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "JhwDTzHrTohO943DfFnycwe8DTG3M6bafbUP3Ns7-2g"
+    },
+    "carol-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "SOwr5VFNlI8s7WqB9jHabmYsD4wcJKsy9nHJqTD1LZo"
+    },
+    "clerk-agent-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "C2BdhT58GmX_QB159O_IHiSqDUrX4QflJZJqcth-ONU"
+    },
+    "dave-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "gAXevjzY75sLMHn_eBUhiXTSVZETCrQtZYuTlF5Bg-s"
+    },
+    "reviewer-agent-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "mzlxShZwgnQf7druLsh84Hvf-OcdXkDIKX6vsh3SeeM"
+    },
+    "stephanie-2026": {
+      "algorithm": "Ed25519",
+      "publicKey": "JEhiUslbKF2bvkaJThWDp1uPIzfzO4QlMrqVxdQ49j0"
+    }
+  },
+  "warning": "Deterministic TEST-ONLY keys; seeds are ...sha256('tcep/0.1 test seed|' + keyId) in tools/build_cases.py. Never use for real evidence."
+}

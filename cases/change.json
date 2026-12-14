@@ -1,0 +1,84 @@
+[
+  {
+    "base": "valid/01-one-human-review.json",
+    "expect": {
+      "status": "UNCHANGED",
+      "still": [
+        "alice"
+      ]
+    },
+    "id": "change-01-same-snapshot",
+    "newRoster": "rosters/roster-v1.json"
+  },
+  {
+    "base": "valid/01-one-human-review.json",
+    "expect": {
+      "status": "CARRY_FORWARD",
+      "still": [
+        "alice"
+      ]
+    },
+    "id": "change-02-unrelated-additions",
+    "newRoster": "rosters/roster-v2.json"
+  },
+  {
+    "base": "valid/01-one-human-review.json",
+    "expect": {
+      "lostReason": [
+        "REVIEWER_LACKS_ROLE"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "still": []
+    },
+    "id": "change-03-reviewer-role-lost",
+    "newRoster": "rosters/roster-v1-role-lost.json"
+  },
+  {
+    "base": "valid/01-one-human-review.json",
+    "expect": {
+      "lostReason": [
+        "REVIEWER_KEY_NOT_BOUND"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "still": []
+    },
+    "id": "change-04-reviewer-key-rotated",
+    "newRoster": "rosters/roster-v1-key-rotated.json"
+  },
+  {
+    "base": "valid/02-quorum-of-two.json",
+    "expect": {
+      "lostReason": [
+        "REVIEWER_REMOVED"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "still": [
+        "alice"
+      ]
+    },
+    "id": "change-05-quorum-two-bob-removed",
+    "newRoster": "rosters/roster-v1-bob-removed.json"
+  },
+  {
+    "base": "valid/01-one-human-review.json",
+    "expect": {
+      "status": "CARRY_FORWARD",
+      "still": [
+        "alice"
+      ]
+    },
+    "id": "change-06-unrelated-bob-removed-alice-sufficient",
+    "newRoster": "rosters/roster-v1-bob-removed.json"
+  },
+  {
+    "base": "invalid/01-meeting-record-alone.json",
+    "expect": {
+      "reasons_incl": [
+        "BASIS_NOT_ESTABLISHED"
+      ],
+      "status": "NOT_EVALUABLE"
+    },
+    "id": "change-07-basis-not-established",
+    "newRoster": "rosters/roster-v2.json"
+  }
+]

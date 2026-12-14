@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "keys": [
+        "alice-2026"
+      ],
+      "kind": "human",
+      "principal": "alice",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "keys": [
+        "bob-2026"
+      ],
+      "kind": "human",
+      "principal": "bob",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "keys": [
+        "carol-2026"
+      ],
+      "kind": "human",
+      "principal": "carol",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "keys": [
+        "dave-2026"
+      ],
+      "kind": "human",
+      "principal": "dave",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "keys": [
+        "reviewer-agent-2026"
+      ],
+      "kind": "agent",
+      "principal": "reviewer-agent",
+      "roles": [
+        "reviewer"
+      ]
+    },
+    {
+      "keys": [
+        "clerk-agent-2026"
+      ],
+      "kind": "agent",
+      "principal": "clerk-agent",
+      "roles": [
+        "observer"
+      ]
+    }
+  ],
+  "profile": "tcep.participant-set/0.1",
+  "team": "team-alpha",
+  "validFrom": "2026-12-11T00:00:00Z",
+  "validUntil": "2026-12-31T23:59:59Z",
+  "version": "v2"
+}

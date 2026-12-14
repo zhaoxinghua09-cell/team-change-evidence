@@ -1,0 +1,213 @@
+{
+  "invalid/01-meeting-record-alone.json": {
+    "reasons_incl": [
+      "MEETING_RECORD_ALONE"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/02-meeting-record-with-digest-no-receipt.json": {
+    "reasons_incl": [
+      "MEETING_RECORD_ALONE"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/03-subject-digest-mismatch.json": {
+    "reasons_incl": [
+      "SUBJECT_DIGEST_MISMATCH"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/04-agent-reviewer.json": {
+    "reasons_incl": [
+      "REVIEWER_NOT_HUMAN"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/05-reviewer-lacks-role.json": {
+    "reasons_incl": [
+      "REVIEWER_LACKS_ROLE"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/06-reviewer-not-in-participant-set.json": {
+    "reasons_incl": [
+      "REVIEWER_NOT_IN_PARTICIPANT_SET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/07-participant-set-digest-mismatch.json": {
+    "reasons_incl": [
+      "UNKNOWN_PARTICIPANT_SET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/08-tampered-signature.json": {
+    "reasons_incl": [
+      "INVALID_SIGNATURE"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/09-untrusted-key.json": {
+    "reasons_incl": [
+      "UNTRUSTED_KEY"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/10-review-outside-roster-validity.json": {
+    "reasons_incl": [
+      "REVIEW_OUTSIDE_ROSTER_VALIDITY"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/11-approval-is-not-review.json": {
+    "reasons_incl": [
+      "ACTION_NOT_ACCEPTED"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/12-quorum-not-met.json": {
+    "reasons_incl": [
+      "QUORUM_NOT_MET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/13-old-receipt-for-current-team.json": {
+    "reasons_incl": [
+      "PARTICIPANT_SET_MISMATCH"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/14-unknown-configuration.json": {
+    "reasons_incl": [
+      "UNKNOWN_CONFIGURATION"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/15-reviewer-key-not-bound.json": {
+    "reasons_incl": [
+      "REVIEWER_KEY_NOT_BOUND"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/16-no-evidence.json": {
+    "reasons_incl": [
+      "NO_REVIEW_RECEIPT"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/17-missing-subject-digest.json": {
+    "reasons_incl": [
+      "MISSING_SUBJECT_DIGEST"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/18-unsupported-claim-kind.json": {
+    "reasons_incl": [
+      "UNSUPPORTED_CLAIM"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/19-quorum-needs-distinct-reviewers.json": {
+    "reasons_incl": [
+      "QUORUM_NOT_MET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/20-invalid-configuration.json": {
+    "reasons_incl": [
+      "INVALID_CONFIGURATION"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/21-configuration-digest-mismatch.json": {
+    "reasons_incl": [
+      "CONFIGURATION_DIGEST_MISMATCH"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/22-duplicate-principal-in-roster.json": {
+    "reasons_incl": [
+      "INVALID_PARTICIPANT_SET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/23-one-key-bound-to-two-principals.json": {
+    "reasons_incl": [
+      "INVALID_PARTICIPANT_SET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/24-not-a-digest-value.json": {
+    "reasons_incl": [
+      "INVALID_SUBJECT_DIGEST"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/25-approved-cannot-be-review-action.json": {
+    "reasons_incl": [
+      "INVALID_CONFIGURATION"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/26-public-key-alias-quorum.json": {
+    "reasons_incl": [
+      "INVALID_PARTICIPANT_SET"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "invalid/27-non-rfc3339-timestamp.json": {
+    "reasons_incl": [
+      "INVALID_TIMESTAMP"
+    ],
+    "verdict": "NOT_EVALUABLE"
+  },
+  "valid/01-one-human-review.json": {
+    "reviewers": [
+      "alice"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/02-quorum-of-two.json": {
+    "reviewers": [
+      "alice",
+      "bob"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/03-rejected-decision-still-review.json": {
+    "reviewers": [
+      "alice"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/04-historical-claim-after-change.json": {
+    "reviewers": [
+      "alice"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/05-fresh-review-after-change.json": {
+    "reviewers": [
+      "carol"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/06-meeting-record-plus-receipt.json": {
+    "reviewers": [
+      "alice"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/07-validity-boundary-inclusive.json": {
+    "reviewers": [
+      "alice"
+    ],
+    "verdict": "ESTABLISHED"
+  },
+  "valid/08-alice-newer-snapshot-fresh.json": {
+    "reviewers": [
+      "alice"
+    ],
+    "verdict": "ESTABLISHED"
+  }
+}

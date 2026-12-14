@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/tcep/0.1/case.schema.json",
+  "title": "TCEP 0.1 case",
+  "description": "Structural companion to spec/tcep-0.1.md. The reference evaluator is the executable contract; this schema does not express cryptographic or semantic checks.",
+  "type": "object",
+  "required": ["profile", "id", "claim", "evidence", "trustedKeys"],
+  "properties": {
+    "profile": {"const": "tcep/0.1"},
+    "id": {"type": "string"},
+    "claim": {
+      "type": "object",
+      "required": ["kind", "subjectDigest", "configurationDigest", "participantSetDigest"],
+      "properties": {
+        "kind": {"const": "human_review"},
+        "subjectDigest": {"$ref": "#/$defs/digest"},
+        "configurationDigest": {"$ref": "#/$defs/digest"},
+        "participantSetDigest": {"$ref": "#/$defs/digest"}
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["configurations", "participantSets", "receipts"],
+      "properties": {
+        "configurations": {"type": "array", "items": {"$ref": "#/$defs/configuration"}},
+        "participantSets": {"type": "array", "items": {"$ref": "#/$defs/participantSet"}},
+        "receipts": {"type": "array", "items": {"$ref": "#/$defs/envelope"}},
+        "meetingRecords": {"type": "array", "items": {"type": "object"}}
+      }
+    },
+    "trustedKeys": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["algorithm", "publicKey"],
+        "properties": {
+          "algorithm": {"const": "Ed25519"},
+          "publicKey": {"type": "string"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "digest": {"type": "string", "pattern": "^sha256:[0-9a-f]{64}$"},
+    "configuration": {
+      "type": "object",
+      "required": ["profile", "id", "requiredRole", "requiredAction", "quorum"],
+      "properties": {
+        "profile": {"const": "tcep.review-configuration/0.1"},
+        "id": {"type": "string"},
+        "requiredRole": {"type": "string", "minLength": 1},
+        "requiredAction": {"const": "reviewed"},
+        "quorum": {"type": "integer", "minimum": 1}
+      }
+    },
+    "participantSet": {
+      "type": "object",
+      "required": ["profile", "team", "version", "validFrom", "validUntil", "members"],
+      "properties": {
+        "profile": {"const": "tcep.participant-set/0.1"},
+        "team": {"type": "string"},
+        "version": {"type": "string"},
+        "validFrom": {"type": "string"},
+        "validUntil": {"type": "string"},
+        "members": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["principal", "kind", "roles", "keys"],
+            "properties": {
+              "principal": {"type": "string"},
+              "kind": {"enum": ["human", "agent"]},
+              "roles": {"type": "array", "items": {"type": "string"}},
+              "keys": {"type": "array", "items": {"type": "string"}}
+            }
+          }
+        }
+      }
+    },
+    "envelope": {
+      "type": "object",
+      "required": ["payload", "signature"],
+      "properties": {
+        "payload": {
+          "type": "object",
+          "required": ["profile", "receiptId", "subjectDigest", "configurationDigest", "participantSetDigest", "reviewer", "action", "decision", "reviewedAt"],
+          "properties": {
+            "profile": {"const": "tcep.review-receipt/0.1"},
+            "receiptId": {"type": "string"},
+            "subjectDigest": {"$ref": "#/$defs/digest"},
+            "configurationDigest": {"$ref": "#/$defs/digest"},
+            "participantSetDigest": {"$ref": "#/$defs/digest"},
+            "reviewer": {"type": "string"},
+            "action": {"type": "string"},
+            "decision": {"type": "string"},
+            "reviewedAt": {"type": "string"}
+          }
+        },
+        "signature": {
+          "type": "object",
+          "required": ["algorithm", "keyId", "value"],
+          "properties": {
+            "algorithm": {"const": "Ed25519"},
+            "keyId": {"type": "string"},
+            "value": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}
